@@ -7,7 +7,7 @@ You can filter by model `column` using query strings in many different ways.
 On version `>0.2.0` we added more filters:
 `in`, `not_in`, `between`, `not_between`
 
-You must add to the url querystrings that will be `field__filter`.
+You must add to the URL query string that will be `field__filter`.
 
 ### Samples:
 ```
@@ -18,3 +18,9 @@ You must add to the url querystrings that will be `field__filter`.
 /api/user?id=10      # equal to
 /api/user?id__not=10 # not equal to
 ```
+
+### Showing filters on request
+
+If you do not remember what filters do you have to use, you can add `show_filters=true` to request and you will receive an extra response parameter will all available filters.
+
+![show filters](https://i.imgur.com/hSfg2vE.png)
