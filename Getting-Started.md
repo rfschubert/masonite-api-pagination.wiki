@@ -12,11 +12,11 @@ Now import it on your `Masonite` resource file.
 from api.serializers import JSONSerializer
 from masonite_api_pagination.resources.PaginatedResource import PaginatedResource
 
-from app.models.tdd.Client import Client
+from app.User import User
 
 
-class ClientResource(PaginatedResource, JSONSerializer):
-    model = Client
+class UserResource(PaginatedResource, JSONSerializer):
+    model = User
 ```
 
 And that's it! You are up and running.
